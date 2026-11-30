@@ -311,7 +311,7 @@ def page(title, body, cls='', desc='Flávio Salzer is a Creative Director and Ar
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://flaviosalzer.com{path}">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27><text y=%27.9em%27 font-size=%2790%27>🫀</text></svg>">
-<script>document.documentElement.classList.add('js');try{{var v=localStorage.getItem('fs-view');if(v==='list'||location.hash==='#list'||(!v&&matchMedia('(max-width:700px)').matches))document.documentElement.classList.add('view-list')}}catch(e){{}}</script>
+<script>document.documentElement.classList.add('js');(function(){{var d=document.documentElement,f=function(){{var h=new Date().getHours();d.classList.toggle('day',h>=6&&h<18)}};f();setInterval(f,60000)}})();try{{var v=localStorage.getItem('fs-view');if(v==='list'||location.hash==='#list'||(!v&&matchMedia('(max-width:700px)').matches))document.documentElement.classList.add('view-list')}}catch(e){{}}</script>
 <style>{CSS}</style>
 </head>
 <body class="{cls}" id="top">

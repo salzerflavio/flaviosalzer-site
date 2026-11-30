@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://flaviosalzer.com/zero-a-ze/">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27><text y=%27.9em%27 font-size=%2790%27>🫀</text></svg>">
-<script>document.documentElement.classList.add('js');try{var v=localStorage.getItem('fs-view');if(v==='list'||location.hash==='#list'||(!v&&matchMedia('(max-width:700px)').matches))document.documentElement.classList.add('view-list')}catch(e){}</script>
+<script>document.documentElement.classList.add('js');(function(){var d=document.documentElement,f=function(){var h=new Date().getHours();d.classList.toggle('day',h>=6&&h<18)};f();setInterval(f,60000)})();try{var v=localStorage.getItem('fs-view');if(v==='list'||location.hash==='#list'||(!v&&matchMedia('(max-width:700px)').matches))document.documentElement.classList.add('view-list')}catch(e){}</script>
 <style>/* ==========================================================
    f* — GUIA PADRÃO
    COR      fundo #000 · texto #bcbcbc · destaque #eeeeee
@@ -380,6 +380,24 @@ html,body{background:#000}
 .dk-face{box-shadow:inset 0 0 0 1px rgba(255,255,255,.16),inset 0 1px 0 rgba(255,255,255,.55),inset 0 -2px 0 rgba(255,255,255,.18),inset 0 -14px 18px -12px rgba(255,255,255,.22)}
 /* legenda do cursor sempre branca */
 .cur-cap{mix-blend-mode:normal;color:#fff;text-shadow:0 0 10px rgba(0,0,0,.35),0 1px 2px rgba(0,0,0,.25)}
+/* ===== dia (6h–18h no relógio de quem visita): tema claro. A noite fica com o tema preto acima ===== */
+html.day{--bg:#ffffff;--tx:#0d0d0d;--hi:#0d0d0d;color-scheme:light}
+html.day,html.day body{background:#fff}
+html.day .m,html.day .m[style*="background-image"],html.day .vplayer,html.day .vplayer iframe{background-color:#f2f2f2}
+html.day .thumb .frame,html.day .collage .thumb .frame,html.day .pr-img{background:#f2f2f2}
+html.day .p-head h1,html.day .p-desc,html.day .statement p,html.day .t-lg,html.day .pn a{color:#0d0d0d}
+html.day .credits{color:rgba(13,13,13,.85)}
+html.day .pn{border-top-color:rgba(13,13,13,.4)}
+html.day .prow{border-top-color:rgba(13,13,13,.22)}html.day .plist .prow:last-child{border-bottom-color:rgba(13,13,13,.22)}
+html.day .vp-tl::before{background:rgba(13,13,13,.25)}html.day .vp-tl i,html.day .loadbar i{background:#0d0d0d}
+html.day .bd{background:#0d0d0d}
+html.day::view-transition-group(root){background:#fff}
+html.day .site-head,html.day .site-head .logo,html.day .site-head nav,html.day .site-head nav a{color:#0d0d0d}
+html.day .cur-cap{mix-blend-mode:difference;color:#fff;text-shadow:none}
+html.day .dk-face{background:rgba(240,242,242,.5)}
+html.day .dk-face::after{background:linear-gradient(180deg,rgba(255,255,255,.42) 0,rgba(255,255,255,.1) 22%,rgba(255,255,255,0) 40%)}
+html.day .dk-b{background:#ddd}
+html,body,.site-head,.site-head nav a,.p-head h1,.p-desc,.t-lg,.credits{transition:background-color .8s,color .8s}
 </style>
 </head>
 <body class="proj" id="top">
