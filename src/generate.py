@@ -41,6 +41,7 @@ def _norm_html(h):
 
 FIXES = [
     ('Produced bu Kaus', 'Produced by Kaus'),
+    ('BesSpoke films', 'Bespoke Films'),
     ('sorrounded', 'surrounded'),
     ('Our visual and imagetic system is based socialization moments after run.', 'Our visual and imagery system is based on the social moments after the run.'),
     ('Here is impossible', 'Here it is impossible'),
